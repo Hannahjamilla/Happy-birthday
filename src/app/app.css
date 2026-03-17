@@ -1,0 +1,6 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFB6D9 0%, #E2BBE9 50%, #C8B6FF 100%);
+  overflow: hidden;
+}
